@@ -3,16 +3,14 @@ from trace_gc.errors import ContractError
 from trace_gc.retrieval.evaluation import retrieval_metrics, synthesis_metrics, efficiency_metrics, heldout_policy_gate, propose_retrieval_changes
 
 class EvaluationTests(unittest.TestCase):
-    def test_retrieval_metrics_known_vector(self):
-        m = retrieval_metrics(["a", "x", "b"], {"a": 2, "b": 1}, k=2)
+    def test_retrieval_metrics_deduplicate_before_ranking(self):
+        m = retrieval_metrics(["x", "x", "a", "b"], {"a": 2, "b": 1}, k=2,
+                              previous_ids=["a", "b", "x"])
         self.assertEqual(m["precision_at_k"], .5)
         self.assertEqual(m["recall_at_k"], .5)
-        self.assertEqual(m["mrr"], 1)
-        self.assertGreater(m["ndcg_at_k"], 0)
-        self.assertLess(m["ndcg_at_k"], 1)
-    def test_duplicates_and_saturation(self):
-        m = retrieval_metrics(["a", "a"], {"a": 1}, k=1, previous_ids=["a"])
-        self.assertEqual(m["context_redundancy"], .5)
+        self.assertEqual(m["mrr"], .5)
+        self.assertAlmostEqual(m["ndcg_at_k"], .52129602861432)
+        self.assertEqual(m["context_redundancy"], .25)
         self.assertTrue(m["retrieval_saturation"])
     def test_no_labels_not_invented(self):
         m = retrieval_metrics([], {}, k=3)
