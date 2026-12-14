@@ -1,6 +1,6 @@
 # Next agent prompt: fix first-page abstract failures and deliver the PR
 
-Work in the public `CompleteDotTech/jraphyte` repository. Start from its current `main` and inspect `AGENTS.md` if one exists. This repository is a TRACE-GC reference implementation with an experimental first-page PDF abstract selector and retrieval comparison. The task is to improve trustworthy first-page abstract extraction and local retrieval, then commit, push, merge, and synchronize the result. Carry the work through the full GitHub PR lifecycle.
+Work in the public `Jev-Engineering/jraphyte` repository. Start from its current `main` and inspect `AGENTS.md` if one exists. This repository is a TRACE-GC reference implementation with an experimental first-page PDF abstract selector and retrieval comparison. The task is to improve trustworthy first-page abstract extraction and local retrieval, then commit, push, merge, and synchronize the result. Carry the work through the full GitHub PR lifecycle.
 
 ## Evidence and scope
 
@@ -30,6 +30,6 @@ Work in the public `CompleteDotTech/jraphyte` repository. Start from its current
 ## GitHub delivery
 
 1. Check `git status`, remotes, branch, and current `main`; preserve unrelated work. Use a focused branch from the latest main. Keep credentials and private papers out of the staged diff. Use the configured SSH signing identity for commits.
-2. Commit the implementation, tests, report, manifest, and documentation. Push the branch to `CompleteDotTech/jraphyte`, open a PR with the causal evidence and test results, and wait for all required GitHub checks. Respect branch protection; resolve failures and conflicts on the branch.
+2. Commit the implementation, tests, report, manifest, and documentation. Push the branch to `Jev-Engineering/jraphyte`, open a PR with the causal evidence and test results, and wait for all required GitHub checks. Respect branch protection; resolve failures and conflicts on the branch.
 3. Merge the PR when checks and review gates allow it. Synchronize the local `main` with the merged public `main`, verify the merge commit on GitHub and signed-commit status, and confirm zero ahead/behind divergence and a clean worktree. If a private mirror is still maintained, fast-forward it only after checking that it shares this public history and that the push is authorized.
 4. Report the PR URL, merge commit, hosted check results, exact local tests, remaining source-review limitations, and both local and remote final states. Do not stop after creating a draft PR or after pushing the branch.

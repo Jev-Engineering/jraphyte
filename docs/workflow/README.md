@@ -53,7 +53,7 @@ The resolver certificate validates input bindings, feasibility and recorded obje
 
 ## Source and verification scope
 
-Reviewed source revision: [`d5ca636`](https://github.com/CompleteDotTech/jraphyte/tree/d5ca636a48e963619f4c89e2958d0bb1a3e72f80). The [source coverage map](SOURCE_MAP.md) links every active runtime, research and tool Python module to its workflow chapters; [source-map.json](source-map.json) records their SHA-256 hashes. Historical archives and retained reports supply context, not additional active execution paths.
+Reviewed source revision: [`d5ca636`](https://github.com/Jev-Engineering/jraphyte/tree/d5ca636a48e963619f4c89e2958d0bb1a3e72f80). The [source coverage map](SOURCE_MAP.md) links every active runtime, research and tool Python module to its workflow chapters; [source-map.json](source-map.json) records their SHA-256 hashes. Historical archives and retained reports supply context, not additional active execution paths.
 
 For this documentation change, verification covers all 12 Mermaid parses, 24 PNG exports, matching Markdown/Mermaid content, local link targets, source coverage and clean whitespace. The [render receipt](render-manifest.json) records exact dimensions and hashes; [verification.json](verification.json) records source/link/export checks. The renderer also checks that each SVG fits inside its export frame, and the outputs were visually reviewed. Runtime code was not changed, and the runtime suite was not rerun for this documentation-only change.
 
