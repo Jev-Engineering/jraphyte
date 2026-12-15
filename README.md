@@ -1,6 +1,34 @@
-<p align="center"><img src="assets/banner.jpg" alt="Violet and cyan diagram of evidence streams passing a hexagonal gate and compiling into a connected knowledge graph." width="100%"></p>
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="jraphyte by Jev Engineering" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**Jev Engineering** · [All repositories](https://github.com/Jev-Engineering) · [Docs](docs/) · [Contributing](https://github.com/Jev-Engineering/.github/blob/main/CONTRIBUTING.md) · [Security](SECURITY.md)
+<!-- showcase:nav:end -->
+
+<div align="center">
 
 # TRACE-GC 0.4.0 — bidirectional GraphRAG integration
+
+<!-- showcase:badges:start -->
+![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-E551BA?logo=python&logoColor=white)
+![Type CLI tool](https://img.shields.io/badge/type-CLI%20tool-F386A1)
+![License MIT](https://img.shields.io/badge/license-MIT-64748B)
+[![Tests](https://github.com/Jev-Engineering/jraphyte/actions/workflows/test.yml/badge.svg)](https://github.com/Jev-Engineering/jraphyte/actions/workflows/test.yml)
+<!-- showcase:badges:end -->
+
+<!-- showcase:tagline:start -->
+<!-- showcase:tagline:generated sha256=f0b9e5ff395aee5b2744a7d3c538e8f48c98b400e300329515ee31e023a375fa -->
+**Build evidence-bound knowledge graphs and GraphRAG validation pipelines with TRACE-GC and Jev.**
+<!-- showcase:tagline:end -->
+
+</div>
+
+---
+
+## About
 
 Evidence-bound graph compilation with immutable observations, explicit policy branches, typed mutation plans, and an authenticated transaction boundary.
 
@@ -24,7 +52,21 @@ Explore the [end-to-end workflow atlas](docs/workflow/README.md): 12 source-revi
 
 The implementation is graph-database agnostic, with tested SQLite and in-memory adapters. Other database adapters are specified interfaces, not installed integrations. The offline vector baseline uses token hashing; trained embeddings are injectable. Community summaries are bounded connected components, not a full Microsoft GraphRAG global pipeline. The existing fixed semantic synthesis tasks remain support/refutation and identity. Live providers, real-data accuracy, deployment calibration, distributed scale and new semantic programs are not claimed as completed gates.
 
-## Run it
+## Install
+
+```bash
+pip install -r requirements.txt
+```
+
+## Quick Start
+
+```bash
+trace-gc --help
+```
+
+## Notes
+
+### Run it
 
 Python 3.11 or later is required. The attached validation report records the exact Python and dependency versions actually exercised; the CI matrix is configured separately and is not a claim that all versions were tested here.
 
@@ -47,7 +89,7 @@ trace-gc demo --output trace-gc-demo
 
 `validate` never grants write authority. An analysis bundle can be structurally valid without an authenticated checkpoint; the output distinguishes those properties. Signed published verification requires an independently enrolled administrator trust file. Do not trust public keys merely because the same bundle or demo supplies them.
 
-## Existing design-review implementation retained
+### Existing design-review implementation retained
 
 | Area | Executable implementation |
 |---|---|
@@ -62,7 +104,7 @@ trace-gc demo --output trace-gc-demo
 
 See [the recommendation traceability matrix](docs/13_recommendation_traceability.md), [runtime specification](docs/12_implementation.md), [deployment and trust guide](docs/14_deployment.md), and [API examples](docs/15_api_examples.md).
 
-## Validation and evidence
+### Validation and evidence
 
 `VALIDATION_REPORT.json` and `VALIDATION_LOG.txt` are retained generated evidence for the v0.4 release: the unchanged original 197-test baseline plus 108 retrieval tests (305 total), all 18 original adversarial probes, canonicalization vectors, the original isolated lifecycle, four GraphRAG scenarios and 91 synthetic retrieval/pipeline comparisons. The current runner also discovers the added first-page validation tests; rerun it for a current result. A skipped external backend test remains explicitly marked skipped. External gates are reported separately.
 
@@ -74,7 +116,7 @@ python review/reproduce_findings.py . --output review/probe_results_after.json
 
 No report in this release establishes model semantic accuracy, empirical production calibration, a completed controlled pilot, live TypeSafe interoperability, distributed-backend behavior, or deployed security certification. Tests that exercise a `RECORDED` or `LIVE` mode flag use fabricated receipts or a mock transport, with isolated test keys. They are boundary tests, not real inference evidence.
 
-## Pinned legacy GraphStore
+### Pinned legacy GraphStore
 
 `trace_gc.legacy.PinnedLegacyBackend` wraps the original store instead of creating a second accepted-graph authority. The upstream graph state and journal remain authoritative; compiler sidecars and source status participate in the same SQLite transaction.
 
@@ -94,7 +136,7 @@ python tools/check_legacy.py --core /path/to/paper-package/graph_synthesis/core.
 
 The optional integration test reads `TRACE_GC_LEGACY_CORE`. Without it, that test is explicitly skipped. Passing the reference-backend tests does not pass the upstream gate. The bridge supports atomic homogeneous additions, retractions, audit-only metadata/proposals, and relation-schema migrations; it rejects mixed add/retract batches and node-type migrations the upstream API cannot represent. See the deployment guide for additional limitations.
 
-## Command reference
+### Command reference
 
 ```text
 trace-gc validate BUNDLE [--trust ADMIN_TRUST.json] [--at UTC_TIMESTAMP]
@@ -112,7 +154,7 @@ trace-gc check-legacy --core CORE.py [--output REPORT.json]
 
 A label evaluation produces an **unsigned review-required artifact**, not an authorization. The replay CLI only creates analysis-only branches. There is intentionally no “publish this untrusted JSON” CLI command.
 
-## Repository layout and compatibility
+### Repository layout and compatibility
 
 The optional [first-page evidence validation](docs/23_first_page_validation.md)
 adds a frozen experimental PDF selector, explicit source-review receipts and a
@@ -136,3 +178,29 @@ its GitHub delivery and verification steps.
 `archive/v0.2/` preserves the original design, tests, schemas and provenance. `archive/v0.3/` preserves the supplied implementation documentation and release reports. `review/graphrag_baseline_audit.json` records byte-level preservation of the original test files and unchanged authority modules. Current contracts in `docs/03_ir_contracts.md`, `docs/05_provenance_replay.md`, and `docs/12_implementation.md` supersede the old record and lifecycle definitions. Future research modules in the old design are not represented as completed experimental findings.
 
 The release manifest lists file sizes and SHA-256 hashes; its own bytes are deliberately excluded to avoid recursive self-hashing. No private keys, credentials, live source documents, persistent test databases, or third-party font files are included.
+
+## License
+
+<!-- showcase:license -->
+<!-- showcase:license:sha256=1e1da3e1b8f3b1434745e8bb2b65c4b9646d9e9805dee9275d59268bfda85bc4 -->
+<!-- showcase:license:body:start -->
+Code and documentation are licensed under the MIT License; see `LICENSE`.
+<!-- showcase:license:body:end -->
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->

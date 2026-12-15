@@ -1,0 +1,150 @@
+{
+ "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+ "evidence": {
+  "config_sha256": "2e037177d2e93c7b51a4f3230e5750a29284bde1dc2c6c7fcfaf88fb960e6ee7",
+  "inputs": {
+   "description": "Build evidence-bound knowledge graphs and GraphRAG validation pipelines with TRACE-GC and Jev.",
+   "icon_sha256": "b9b52fe1e1a6548e84593a545b8dadcfe461f62867664d5b4407f3a568e51020",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "558090f018cee34a78f2c0f5db5d316e6f2c7e934bedd995744c206a6414839d",
+   "owner": "Jev-Engineering",
+   "repo": "jraphyte",
+   "topics": [
+    "cli",
+    "graphrag",
+    "jev",
+    "knowledge-graph",
+    "provenance",
+    "python"
+   ],
+   "type": "cli",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "c7b3872a4c635398b7e18a0f2be749e7114518914557f0b08ac6d6df4d721391"
+   },
+   "docs/images/banner.png": {
+    "sha256": "41bcb6a1b782fa5431c352dcefcbdaa368be45dc3df726a54a738116cdac37af"
+   },
+   "docs/images/card.svg": {
+    "sha256": "c12fdf89f225265f29e716314899c9f08ccfb9dbebecf8d783d6db12055f5136"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "c198d598defe55c26f2d4d3aed51910940aa68d9be24dfce20abc1bdd1a66362",
+ "inputs": {
+  "description": "Build evidence-bound knowledge graphs and GraphRAG validation pipelines with TRACE-GC and Jev.",
+  "icon_sha256": "b9b52fe1e1a6548e84593a545b8dadcfe461f62867664d5b4407f3a568e51020",
+  "language": "Python",
+  "license": "MIT",
+  "override_sha256": "558090f018cee34a78f2c0f5db5d316e6f2c7e934bedd995744c206a6414839d",
+  "owner": "Jev-Engineering",
+  "repo": "jraphyte",
+  "topics": [
+   "cli",
+   "graphrag",
+   "jev",
+   "knowledge-graph",
+   "provenance",
+   "python"
+  ],
+  "type": "cli",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 133540,
+   "chips": [
+    {
+     "box": [
+      520,
+      257.9,
+      64.1,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Jev"
+    },
+    {
+     "box": [
+      596.1,
+      257.9,
+      141.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "manifest",
+     "text": "Python 3.11+"
+    },
+    {
+     "box": [
+      749.2,
+      257.9,
+      91.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "readme",
+     "text": "Offline"
+    },
+    {
+     "box": [
+      852.7,
+      257.9,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "c198d598defe55c26f2d4d3aed51910940aa68d9be24dfce20abc1bdd1a66362",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1388663671,
+   "scale": 2,
+   "sha256": "41bcb6a1b782fa5431c352dcefcbdaa368be45dc3df726a54a738116cdac37af"
+  },
+  "card.svg": {
+   "bytes": 23840,
+   "fingerprint": "c198d598defe55c26f2d4d3aed51910940aa68d9be24dfce20abc1bdd1a66362",
+   "repository_id": 1388663671,
+   "sha256": "c12fdf89f225265f29e716314899c9f08ccfb9dbebecf8d783d6db12055f5136"
+  }
+ },
+ "provenance": {
+  "fingerprint": "c198d598defe55c26f2d4d3aed51910940aa68d9be24dfce20abc1bdd1a66362",
+  "first_run_at": "2026-12-15T11:09:46Z",
+  "last_changed_at": "2026-12-15T11:09:46Z",
+  "last_run_at": "2026-12-15T11:09:46Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "Jev-Engineering/jraphyte",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
