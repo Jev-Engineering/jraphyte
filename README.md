@@ -143,6 +143,7 @@ trace-gc validate BUNDLE [--trust ADMIN_TRUST.json] [--at UTC_TIMESTAMP]
 trace-gc demo --output DIRECTORY
 trace-gc graphrag-demo --output DIRECTORY
 trace-gc graphrag-benchmark --output DIRECTORY
+trace-gc domain-workload --output DIRECTORY [--repetitions INTEGER] [--workers INTEGER]
 trace-gc canonical INPUT.json
 trace-gc replay-policy BUNDLE --policy ANALYSIS_POLICY.json --output BRANCH.json [--trust ADMIN_TRUST.json] [--at UTC_TIMESTAMP]
 trace-gc evaluate-labels LABELS.json --scope SCOPE.json --protocol PROTOCOL.json
@@ -150,6 +151,7 @@ trace-gc evaluate-labels LABELS.json --scope SCOPE.json --protocol PROTOCOL.json
     --confidence NUMBER --expires-at UTC_TIMESTAMP --output QUALIFICATION.json
 trace-gc audit-sample ACCEPTED_ACTION_IDS.json --size INTEGER --seed INTEGER --output SAMPLE.json
 trace-gc check-legacy --core CORE.py [--output REPORT.json]
+trace-gc paper-pilot evaluate RECEIPTS.json --protocol PROTOCOL.json [--recovery RECOVERY.json] --output REPORT.json
 ```
 
 A label evaluation produces an **unsigned review-required artifact**, not an authorization. The replay CLI only creates analysis-only branches. There is intentionally no “publish this untrusted JSON” CLI command.
@@ -173,7 +175,7 @@ source-first sample; its preservation gate still fails.
 The [implementation prompt](NEXT_AGENT_PROMPT.md) defines the follow-up work and
 its GitHub delivery and verification steps.
 
-`trace_gc/` is the v0.4 runtime. `schemas/runtime/` contains 28 standalone schemas, also embedded as package resources. The existing 0.3.0 record envelope stays compatible; retrieval payloads use `trace-retrieval-v1`. `tools/validate_package.py` is the separately hardened legacy fixture checker; it still denies publication. `examples/bundle.json` exercises that compatibility checker. `examples/runtime/` contains the retained runtime lifecycle examples and canonical vectors. Do not pass one format to the other's validator or rehash old live observations into the new format.
+`trace_gc/` is the v0.4 runtime. `schemas/runtime/` contains 38 standalone schemas, also embedded as package resources. The existing 0.3.0 record envelope stays compatible; retrieval payloads use `trace-retrieval-v1`. `tools/validate_package.py` is the separately hardened legacy fixture checker; it still denies publication. `examples/bundle.json` exercises that compatibility checker. `examples/runtime/` contains the retained runtime lifecycle examples and canonical vectors. Do not pass one format to the other's validator or rehash old live observations into the new format.
 
 `archive/v0.2/` preserves the original design, tests, schemas and provenance. `archive/v0.3/` preserves the supplied implementation documentation and release reports. `review/graphrag_baseline_audit.json` records byte-level preservation of the original test files and unchanged authority modules. Current contracts in `docs/03_ir_contracts.md`, `docs/05_provenance_replay.md`, and `docs/12_implementation.md` supersede the old record and lifecycle definitions. Future research modules in the old design are not represented as completed experimental findings.
 

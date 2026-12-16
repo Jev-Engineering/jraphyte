@@ -38,7 +38,7 @@
     {
       "path": "NEXT_AGENT_PROMPT.md",
       "bytes": 9215,
-      "sha256": "45204c9bc73d458e3b4e0e51b7ae10530cb6062104aa60ca3804565997a8f54e"
+      "sha256": "6c384b29b1b6acd06960e91084f46874fc8d5b8eedcbc717028e1ce9c699c200"
     },
     {
       "path": "PACKAGING_REPORT.json",
@@ -47,8 +47,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12433,
-      "sha256": "75c388f44abe26b7f7c4d9b9259d6e6186a02e4e86fd8838f029ad0ebb65d04e"
+      "bytes": 12824,
+      "sha256": "cd05f371c854a9db451fc9ed8cb2059e3876d2571a2c456b01889f4b06c956ae"
     },
     {
       "path": "SECURITY.md",
@@ -983,7 +983,7 @@
     {
       "path": "docs/workflow/README.md",
       "bytes": 8962,
-      "sha256": "6c54074bca02b3e261a366c60b9f8ac3852caf306b99f5bfe984d039d57e04e1"
+      "sha256": "de56c2e80e7d63cb989dcd239e1ebbc8824234196f240926aef7873620561be7"
     },
     {
       "path": "docs/workflow/SOURCE_MAP.md",
